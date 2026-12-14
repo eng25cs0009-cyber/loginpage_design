@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casio ClassWiz Payback Programme</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 25px;
+            background: #e8e4df;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+        }
+        .card {
+            width: 520px;
+            min-height: 1050px;
+            padding: 35px 30px 25px;
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            color: white;
+            background: linear-gradient(150deg, #2860ad, #06408b);
+            border: 2px solid #b6c9df;
+            box-shadow: 0 8px 20px #999;
+        }
+        .content {
+            position: relative;
+            z-index: 1;
+        }
+        .logo {
+            font-size: 48px;
+            font-weight: 900;
+            letter-spacing: -2px;
+            margin-bottom: 25px;
+            text-shadow: 0 2px 3px #b9d8eb;
+        }
+        .heading {
+            border: 2px dotted #d9e7f7;
+            border-radius: 15px;
+            padding: 15px 8px;
+            margin-bottom: 20px;
+            font-size: 31px;
+            font-weight: bold;
+            line-height: 1.2;
+        }
+        .heading span {
+            display: block;
+            color: #ffe34d;
+            margin-bottom: 5px;
+        }
+        .heading .white {
+            color: white;
+        }
+        .subtitle {
+            font-size: 20px;
+            font-weight: bold;
+            line-height: 1.4;
+            margin-bottom: 20px;
+        }
+        .subtitle span {
+            display: block;
+            color: #ffe34d;
+        }
+        .calculator {
+            width: 150px;
+            margin: 20px auto;
+        }
+        .calculator img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+        .tagline {
+            font-size: 21px;
+            margin: 25px 0 30px;
+        }
+        .cashback {
+            position: relative;
+            background: #f2f6e8;
+            color: #18344b;
+            padding: 22px 15px 18px;
+            min-height: 280px;
+            border-radius: 3px;
+        }
+        .cashback::before {
+            content: "";
+            position: absolute;
+            top: -12px;
+            left: 48%;
+            border-left: 13px solid transparent;
+            border-right: 13px solid transparent;
+            border-bottom: 13px solid #f2f6e8;
+        }
+        .scan {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .cashback-label {
+            display: inline-block;
+            background: #174b91;
+            color: white;
+            padding: 6px 22px;
+            border-radius: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .qr img {
+            width: 120px;
+            height: 120px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto 15px;
+        }
+        .worth {
+            font-size: 15px;
+            margin-bottom: 2px;
+        }
+        .amount {
+            font-size: 35px;
+            font-weight: bold;
+            color: #164b92;
+        }
+        .serial {
+            font-size: 10px;
+            margin-top: 10px;
+            color: #344c4e;
+        }
+        .coin {
+            position: absolute;
+            width: 55px;
+            height: 75px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #fff58b, #f4c52d, #ffe987);
+            border: 3px solid #f9dc5d;
+            color: #e2b52c;
+            font-size: 32px;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transform: rotate(30deg);
+            box-shadow: inset 0 0 5px #d4a820;
+            z-index: 2;
+        }
+        .coin-left {
+            left: 5px;
+            top: 720px;
+        }
+        .coin-right {
+            right: 5px;
+            bottom: 35px;
+            transform: rotate(-25deg);
+        }
+        .small-coin {
+            position: absolute;
+            right: 90px;
+            top: 720px;
+            width: 16px;
+            height: 22px;
+            border-radius: 50%;
+            background: #f8d64d;
+            border: 1px solid #e5b72d;
+        }
+        .footer {
+            margin-top: 20px;
+            font-size: 11px;
+            line-height: 1.5;
+            text-align: left;
+            color: #dce8fa;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="content">
+            <div class="logo">CASIO</div>
+            <div class="heading">
+                <span>ClassWiz Payback</span>
+                <span class="white">Programme.</span>
+            </div>
+            <div class="subtitle">
+                Unlock Cashback with every
+                <span>Casio fx-991CW Calculator*</span>
+            </div>
+            <div class="calculator">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.lJlcHD9vum6vlutPx3uuBQHaO0?r=0&pid=Api&h=220&P=0" alt="Casio fx-991CW Calculator">
+            </div>
+            <div class="tagline">
+                Get rewarded for choosing smart.
+            </div>
+            <div class="cashback">
+                <div class="scan">Scan to Claim Your</div>
+                <div class="cashback-label">CASHBACK</div>
+                <div class="qr">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.Zq3oNHwMsquUDoU20bMKdwHaHa?r=0&pid=Api&h=220&P=0" alt="Cashback QR Code">
+                </div>
+                <div class="worth">Worth up to</div>
+                <div class="amount">₹1695</div>
+                <div class="serial">
+                    SN: CCPP0000074379
+                </div>
+            </div>
+            <div class="footer">
+                *T&C applies<br>
+                *Product image shown is for representation purpose only.<br>
+                Actual Product may vary.
+            </div>
+        </div>
+        <div class="coin coin-left">₹</div>
+        <div class="coin coin-right">₹</div>
+        <div class="small-coin"></div>
+    </div>
+</body>
+</html>
